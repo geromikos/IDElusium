@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDElusium — Игра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>IDElusium</h1>
+        <p>Странное место...</p>
+    </header>
+
+    <section class="game-preview">
+        <div class="screenshot-container">
+            <img src="images/game-screenshot.jpg" alt="Скриншот игры Backrooms">
+            <button class="play-button" id="playButton">Играть</button>
+        </div>
+        
+        <!-- Счётчик скачиваний -->
+        <div class="download-stats">
+            <div class="stat-item">
+                <div class="stat-number" id="downloadCount">1 247</div>
+                <div class="stat-label">Скачиваний</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4.8</div>
+                <div class="stat-label">Рейтинг</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">3 421</div>
+                <div class="stat-label">Игроков</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Интересные элементы -->
+    <div class="features">
+        <div class="feature-card">
+            <h3>🌌 Бесконечные уровни</h3>
+            <p>Каждый раз генерируются новые загадочные коридоры</p>
+        </div>
+        <div class="feature-card">
+            <h3>😱 Атмосфера ужаса</h3>
+            <p>Погрузитесь в мир, где каждый шаг может стать последним</p>
+        </div>
+        <div class="feature-card">
+            <h3>🔎 Секреты и загадки</h3>
+            <p>Найдите скрытые подсказки и раскройте тайны Backrooms</p>
+        </div>
+    </div>
+
+    <section class="reviews">
+        <h2>Отзывы игроков</h2>
+        <div id="reviews-list">
+            <!-- Отзывы будут добавляться здесь -->
+        </div>
+        <div class="review-form">
+            <h3>Оставить отзыв</h3>
+            <form id="reviewForm">
+                <input type="text" id="name" placeholder="Ваше имя" required>
+                <textarea id="review" placeholder="Ваш отзыв" required></textarea>
+                <button type="submit">ОТПРАВИТЬ</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Backrooms. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
